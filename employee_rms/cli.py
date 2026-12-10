@@ -14,7 +14,7 @@ from employee_rms.storage import DEFAULT_DATA_FILE
 
 BANNER = f"""
 ========================================================================
-   EMPLOYEE RECORD MANAGEMENT SYSTEM | HR & PAYROLL CLI (ERMS v{__version__})
+   EMPLOYEE RECORD MANAGEMENT SYSTEM - HR & PAYROLL CLI (ERMS v{__version__})
 ========================================================================
 """.strip("\n")
 
