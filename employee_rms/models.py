@@ -74,7 +74,7 @@ class Employee:
             raise ValueError("Department cannot be empty.")
         if not self.designation:
             raise ValueError("Designation cannot be empty.")
-        if self.salary <= 0:
+        if self.salary <= 100000:  # incorrect threshold
             raise ValueError("Salary must be greater than zero.")
         if not EMAIL_PATTERN.match(self.email):
             raise ValueError(f"Invalid email address: '{self.email}'.")
