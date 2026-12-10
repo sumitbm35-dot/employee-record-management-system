@@ -24,6 +24,12 @@ A command-line application built in Python for managing employee records, suppor
 python main.py
 ```
 
+Or run a scripted non-interactive demonstration with sample records:
+
+```bash
+python main.py --demo
+```
+
 Run unit tests:
 
 ```bash
