@@ -158,3 +158,7 @@ class EmployeeService:
                 self.add_employee(emp_id, name, dept, desig, salary, email)
                 added += 1
         return added
+
+    def count_employees(self) -> int:
+        """Return total number of active employee records."""
+        return len(self.records)
